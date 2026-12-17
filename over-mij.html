@@ -2,7 +2,7 @@
 <html lang="nl">
      <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1,0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>over-mij</title>
         <link rel="stylesheet" href="css/style.css">
         <script src="script.js" defer></script>
@@ -14,11 +14,18 @@
                 <span class="logo-letter">N</span>
                 <span class="name">Najma Sadat</span>
                </a>
-               <nav class="navbar">
+                <button class="menu-toggle" id="menuToggle" type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navbar">
+        ☰
+      </button>
+               <nav class="navbar" id="navbar">
                 <a href="index.html">Home</a>
                 <a href="over-mij.html">Over mij</a>
                 <a href="projecten.html">Projecten</a>
                 <a href="contact.html">Contact</a>
+                <button id="darkModeToggle">Dark Mode</button>
             </nav>
 
            </header>
@@ -84,7 +91,7 @@
                     </table>
                 </div>
             </section>
-       </mijn>
+       </main>
         <footer class="portfolio-footer">
         <a href="index.html" class="footer-logo">
             <span class="footer-letter">N</span>
@@ -105,5 +112,6 @@
                 &copy;2026 Najma Sadat. All rights reserved.
             </p>
         </footer> 
+        
      </body>
 </html>
